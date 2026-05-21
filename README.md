@@ -94,25 +94,24 @@ plt.show()
 
 ### Original Image
 <br>
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/06a44eb9-a7c7-4233-978e-8510cee1a3a2" />
-
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/c2d55e63-d965-455b-9458-973cd5e3d257" />
 <br>
 
 ### Global Thresholding
 <br>
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/8490c5e1-5b28-43c5-a0df-9e28d3148b16" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f6263e9b-0267-4d61-9489-f36c5fbf440c" />
 
 <br>
 
 ### Adaptive Thresholding
 <br>
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/c0ee3ea2-4555-4d66-a5ce-2d85be7ac6e1" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/aa3ac104-d834-4d43-9368-2f91ceb75454" />
 
 <br>
 
 ### Optimum Global Thesholding using Otsu's Method
 <br>
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/7edf71d8-1009-428a-8ef3-1c7b91aba390" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5d84f447-be10-4dfd-89fc-159f719f54cc" />
 
 <br>
 
